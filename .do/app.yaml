@@ -1,0 +1,22 @@
+# DigitalOcean App Platform spec: one scheduled job, no web service.
+# Builds the Dockerfile and runs one sync every day at 02:00 UTC, then exits.
+name: kestrel-sync
+region: sgp
+jobs:
+  - name: daily-sync
+    kind: SCHEDULED
+    schedule:
+      cron: "0 2 * * *"
+      time_zone: UTC
+    github:
+      repo: Kouro2510/kestrel-sync
+      branch: main
+      deploy_on_push: true
+    dockerfile_path: Dockerfile
+    run_command: python main.py
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    instance_count: 1
+    envs:
+      - key: API_KEY
+        scope: RUN_TIME
+        type: SECRET
