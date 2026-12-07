@@ -48,8 +48,8 @@ so the job counts words and applies the same sliding-window rule to log them.
 `.github/workflows/daily-sync.yml` builds the Docker image and runs it every day at 02:00 UTC
 (the API key is stored as a repository secret). Every run uploads `last_run.json` plus the Markdown files as an artefact.
 
-- Job logs: <LINK TO ACTIONS RUNS>
-- Last run: `added=… updated=… skipped=…` (see artefact `last-run`)
+- Job logs: https://github.com/Kouro2510/kestrel-sync/actions/workflows/daily-sync.yml
+- Last run: `added=0 updated=0 skipped=398 removed=0 failed=0` (store: 398 files / ~1185 chunks, see artefact `last-run`)
 
 ## Assistant screenshot
 OptiBot (Google AI Studio, File Search on the store, system prompt verbatim) answering
