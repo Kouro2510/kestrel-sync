@@ -52,7 +52,7 @@ so the job counts words and applies the same sliding-window rule to log them.
 - Last run: `added=0 updated=0 skipped=398 removed=0 failed=0` (store: 398 files / ~1185 chunks, see artefact `last-run`)
 
 ## Assistant screenshot
-OptiBot (Google AI Studio, File Search on the store, system prompt verbatim) answering
-*"How do I add a YouTube video?"* with cited Article URLs:
+OptiBot (`gemini-2.5-flash` + File Search on the `optibot-kb` store, system prompt verbatim, run via `ask.py`)
+answering *"How do I add a YouTube video?"* with a cited Article URL:
 
 ![OptiBot answer](docs/screenshot.png)
